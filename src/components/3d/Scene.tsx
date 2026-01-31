@@ -8,9 +8,7 @@ const PHOTOS = Array.from({ length: 12 }, (_, i) => ({
   position: [(Math.random() - 0.5) * 8, 0.05 + i * 0.01, (Math.random() - 0.5) * 5 + 1] as [number, number, number],
   rotation: [-Math.PI / 2, 0, (Math.random() - 0.5) * Math.PI] as [number, number, number],
   url: `https://picsum.photos/id/${10 + i}/600/600`,
-  caption: `Figure ${i+1} \n . \n Visual Data Sample`,
-  url: 'https://' + 'picsum.photos/id/' + (50 + i) + '/600/600',
-  url: `https://picsum.photos/id/${10 + i}/600/600`
+  caption: `Figure ${i+1} \n . \n Visual Data Sample`
 }));
 
 export const Scene = () => {
