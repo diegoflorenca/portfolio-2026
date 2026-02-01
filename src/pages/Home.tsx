@@ -39,10 +39,10 @@ const Home = () => {
           subtitle="Deep dive into 3 key case studies: Panevo, Centro Paula Souza, and Engineering Mentorship."
           icon={Code}
         />
-        <DashboardCard 
-          to="/photography" 
-          title="Photography" 
-          subtitle="Interactive gallery of analog moments. 3D spatial experience."
+        <DashboardCard
+          to="/photography"
+          title="Photography"
+          subtitle="A focused gallery of analog moments with quiet, minimal navigation."
           icon={Camera}
         />
         <DashboardCard 

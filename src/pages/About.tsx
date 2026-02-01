@@ -43,10 +43,10 @@ const About = () => {
                      I am a Full-Stack Engineer with a background in Education and Digital Design. My work sits at the intersection of systematic engineering and intuitive user experience.
                   </p>
                   <p>
-                     Drawing inspiration from functionalist design principles, I build software that is honest, unobtrusive, and thorough down to the last detail. Whether re-architecting legacy systems for better performance or crafting 3D interactions for the web, my goal is clarity.
+                     Drawing inspiration from functionalist design principles, I build software that is honest, unobtrusive, and thorough down to the last detail. Whether re-architecting legacy systems for better performance or crafting detail-oriented interfaces for the web, my goal is clarity.
                   </p>
                   <p>
-                     Currently delivering scalable solutions using React, TypeScript, and Python, while exploring the boundaries of web graphics with Three.js.
+                     Currently delivering scalable solutions using React, TypeScript, and Python, while applying a disciplined UX practice to every layer of the experience.
                   </p>
                </div>
             </div>
@@ -59,7 +59,7 @@ const About = () => {
                  <SpecRow label="Frontend Architecture" value="React, TypeScript, Next.js, Vue, State Management (Redux/Zustand)" />
                  <SpecRow label="Backend Systems" value="Python (Django/FastAPI), Node.js, PostgreSQL, Redis" />
                  <SpecRow label="DevOps & Cloud" value="Docker, AWS (EC2, S3, Lambda), CI/CD, Linux Administration" />
-                 <SpecRow label="UI / UX Engineering" value="Tailwind CSS, Framer Motion, Three.js (R3F), Accessibility (WCAG)" />
+                 <SpecRow label="UI / UX Engineering" value="Tailwind CSS, Framer Motion, Accessibility (WCAG), Design Systems" />
                  <SpecRow label="Testing Protocols" value="Jest, Cypress, TestCafe, PyTest" />
                  <SpecRow label="Design Tools" value="Figma, Adobe Creative Suite, Blender" />
              </div>

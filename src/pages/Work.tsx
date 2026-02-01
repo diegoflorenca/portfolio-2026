@@ -1,5 +1,23 @@
 import { ExternalLink, Layers, BarChart, Users } from 'lucide-react';
 
+interface CaseStudySection {
+  problem: string;
+  solution: string;
+  engineering: string;
+  ux: string;
+  link?: string;
+}
+
+interface CaseStudyProps {
+  number: string;
+  title: string;
+  role: string;
+  summary: string;
+  icon: React.ComponentType<{ className?: string }>;
+  stack: string[];
+  sections: CaseStudySection;
+}
+
 const TechBadge = ({ children }: { children: React.ReactNode }) => (
   <span className="inline-flex items-center px-2.5 py-0.5 rounded text-xs font-medium bg-gray-100 text-gray-800 border border-gray-200 font-mono transition-colors hover:bg-portfolio-accent hover:text-white cursor-default">
     {children}
@@ -13,12 +31,12 @@ const Section = ({ title, children }: { title: string, children: React.ReactNode
   </div>
 );
 
-const CaseStudy = ({ number, title, role, summary, icon: Icon, stack, sections }: any) => (
+const CaseStudy = ({ number, title, role, summary, icon: Icon, stack, sections }: CaseStudyProps) => (
   <article className="bg-white border-t-[6px] border-portfolio-accent shadow-sm hover:shadow-md transition-shadow duration-300 p-8 md:p-12 mb-12 relative overflow-hidden group">
     <div className="absolute top-0 right-0 bg-gray-100 px-4 py-2 rounded-bl text-xs font-bold text-gray-500 uppercase tracking-widest font-mono">
       Project 0{number}
     </div>
-    
+
     <header className="mb-8 border-b border-gray-100 pb-8">
       <div className="flex items-center mb-4">
         <div className="p-3 bg-portfolio-accent/10 rounded-full mr-4 text-portfolio-accent group-hover:scale-110 transition-transform duration-300">
