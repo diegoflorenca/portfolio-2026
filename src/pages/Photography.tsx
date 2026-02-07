@@ -160,28 +160,24 @@ const Photography = () => {
             </div>
           </div>
 
-          <div className="bg-white border border-gray-200 shadow-sm p-5 space-y-5">
+          <div className="bg-white border border-gray-200 shadow-sm p-4 space-y-3">
             <div>
               <p className="text-xs font-bold uppercase tracking-widest text-gray-400">Navigation</p>
-              <p className="text-sm text-gray-600 mt-2">Use arrow keys or select a frame below.</p>
+              <p className="text-xs text-gray-600 mt-1">Use arrow keys or select a frame below.</p>
             </div>
-            <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-2 gap-3">
+            <div className="grid grid-cols-4 lg:grid-cols-3 gap-1.5">
               {PHOTOS.map((photo, index) => (
                 <button
                   key={photo.id}
                   type="button"
                   onClick={() => setActiveIndex(index)}
-                  className={`border transition-all text-left ${
+                  className={`border transition-all ${
                     index === activeIndex
-                      ? 'border-portfolio-accent shadow-sm'
+                      ? 'border-portfolio-accent ring-1 ring-portfolio-accent'
                       : 'border-gray-200 hover:border-portfolio-accent'
                   }`}
                 >
                   <img src={photo.url} alt={photo.title} className="w-full aspect-square object-cover" />
-                  <div className="px-2 py-2">
-                    <p className="text-xs font-semibold text-portfolio-text">{photo.title}</p>
-                    <p className="text-[10px] uppercase tracking-widest text-gray-400 mt-1">{photo.location}</p>
-                  </div>
                 </button>
               ))}
             </div>
